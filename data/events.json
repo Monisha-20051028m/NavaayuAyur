@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "title": "Free Diabetes Check-up Camp",
+    "date": "2025-11-02",
+    "date_pretty": "Nov 2, 2025",
+    "location": "Navaayu Ayurveda Centre, Tiruppur",
+    "description": "Free diabetes screening & dietary counselling.",
+    "poster": "images/parchakarma.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Blood Donation Drive",
+    "date": "2025-12-10",
+    "date_pretty": "Dec 10, 2025",
+    "location": "Navaayu Ayurveda Centre",
+    "description": "Annual blood donation camp in partnership with Tiruppur Hospital.",
+    "poster": "images/poster1.jpg"
+  }
+]

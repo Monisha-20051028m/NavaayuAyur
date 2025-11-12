@@ -1,0 +1,18 @@
+/* small customizations on top  */
+body { -webkit-font-smoothing: antialiased; }
+
+.bg-emerald-600 {
+  background-color: #059669; /* emerald-600  color */
+}
+
+
+/* nice rounded page feel on mobile */
+@media (max-width: 768px) {
+  main { padding-bottom: 100px; }
+}
+
+/* modal image visible */
+#modalImg { display: block; }
+
+/* hide mobile scrollbar for horizontal */
+.scrollbar-hide::-webkit-scrollbar { height: 6px; display: none; }
